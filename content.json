@@ -16,11 +16,11 @@
   "watch": [
     { "match": "QFA1",  "title": "The Kangaroo Route", "text": "Qantas QF1, Sydney to London via Singapore" },
     { "match": "BAW11", "title": "British Airways from London", "text": "BA11, about 13 hours non-stop" },
-    { "match": "SIA23", "title": "The world's longest flight", "text": "SQ23 to New York, about 18 hours" },
-    { "match": "SIA21", "title": "Ultra long-haul to Newark", "text": "SQ21, one of the longest flights in the world" }
+    { "match": "SIA23", "title": "The world's longest flight", "text": "SQ23 from New York JFK, about 18 hours non-stop" },
+    { "match": "SIA21", "title": "Ultra long-haul from Newark", "text": "SQ21 from New York Newark, one of the longest flights in the world" }
   ],
   "facts": {
-    "A359": ["SIA's ultra-long-range A350s have only business and premium economy seats"],
+    "A359": ["Singapore Airlines flies a handful of ultra-long-range A350s with no economy seats at all, only business and premium economy"],
     "*": [
       "Changi Airport handled its first flights in 1981",
       "The control tower at Changi is about 80 metres tall"
