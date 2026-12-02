@@ -1,0 +1,32 @@
+{
+  "messages": [
+    {
+      "from": "2026-12-25", "to": "2026-12-25", "hour": 8,
+      "caption": "From Ryan & Ceci",
+      "title": "Merry Christmas, Uncle Ramesh!",
+      "text": "We hope this little window on the sky brings you a smile every day. With love, Ryan & Ceci"
+    },
+    {
+      "from": "2027-01-01", "to": "2027-01-01", "hour": 9,
+      "caption": "From Ryan & Ceci",
+      "title": "Happy New Year!",
+      "text": "Here's to another year of planes over Tampines."
+    }
+  ],
+  "watch": [
+    { "match": "QFA1",  "title": "The Kangaroo Route", "text": "Qantas QF1, Sydney to London via Singapore" },
+    { "match": "BAW11", "title": "British Airways from London", "text": "BA11, about 13 hours non-stop" },
+    { "match": "SIA23", "title": "The world's longest flight", "text": "SQ23 to New York, about 18 hours" },
+    { "match": "SIA21", "title": "Ultra long-haul to Newark", "text": "SQ21, one of the longest flights in the world" }
+  ],
+  "facts": {
+    "A359": ["SIA's ultra-long-range A350s have only business and premium economy seats"],
+    "*": [
+      "Changi Airport handled its first flights in 1981",
+      "The control tower at Changi is about 80 metres tall"
+    ]
+  },
+  "days": [
+    { "date": "12-01", "title": "December skies", "text": "The busiest travel month of the year at Changi" }
+  ]
+}
