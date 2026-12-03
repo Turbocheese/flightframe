@@ -1,32 +1,126 @@
 {
   "messages": [
     {
-      "from": "2026-12-25", "to": "2026-12-25", "hour": 8,
+      "from": "2026-12-25",
+      "to": "2026-12-25",
+      "hour": 8,
       "caption": "From Ryan & Ceci",
       "title": "Merry Christmas, Uncle Ramesh!",
       "text": "We hope this little window on the sky brings you a smile every day. With love, Ryan & Ceci"
     },
     {
-      "from": "2027-01-01", "to": "2027-01-01", "hour": 9,
+      "from": "2027-01-01",
+      "to": "2027-01-01",
+      "hour": 9,
       "caption": "From Ryan & Ceci",
       "title": "Happy New Year!",
       "text": "Here's to another year of planes over Tampines."
     }
   ],
   "watch": [
-    { "match": "QFA1",  "title": "The Kangaroo Route", "text": "Qantas QF1, Sydney to London via Singapore" },
-    { "match": "BAW11", "title": "British Airways from London", "text": "BA11, about 13 hours non-stop" },
-    { "match": "SIA23", "title": "The world's longest flight", "text": "SQ23 from New York JFK, about 18 hours non-stop" },
-    { "match": "SIA21", "title": "Ultra long-haul from Newark", "text": "SQ21 from New York Newark, one of the longest flights in the world" }
+    {
+      "match": "QFA1",
+      "title": "The Kangaroo Route",
+      "text": "Qantas QF1, Sydney to London via Singapore"
+    },
+    {
+      "match": "BAW11",
+      "title": "British Airways from London",
+      "text": "BA11, about 13 hours non-stop"
+    },
+    {
+      "match": "SIA23",
+      "title": "The world's longest flight",
+      "text": "SQ23 from New York JFK, about 18 hours non-stop"
+    },
+    {
+      "match": "SIA21",
+      "title": "Ultra long-haul from Newark",
+      "text": "SQ21 from New York Newark, one of the longest flights in the world"
+    }
   ],
   "facts": {
-    "A359": ["Singapore Airlines flies a handful of ultra-long-range A350s with no economy seats at all, only business and premium economy"],
+    "A359": [
+      "Singapore Airlines flies a handful of ultra-long-range A350s with no economy seats at all, only business and premium economy",
+      "The A350 first flew on 14 June 2013",
+      "Pilots rated on the A330 can fly the A350 after a short course: the cockpits are that alike"
+    ],
     "*": [
       "Changi Airport handled its first flights in 1981",
-      "The control tower at Changi is about 80 metres tall"
+      "The control tower at Changi is about 80 metres tall",
+      "Changi Airport opened on 1 July 1981",
+      "Before Changi, Paya Lebar was Singapore's main airport, from 1955 to 1981",
+      "Kallang Airport, opened in 1937, was Singapore's first civil airport",
+      "Seletar began as a Royal Air Force base in the late 1920s",
+      "Jewel's Rain Vortex is the world's tallest indoor waterfall, at 40 metres",
+      "Changi's Terminal 5 is being built, and is planned to open in the mid-2030s",
+      "Planes take off and land into the wind, which is why Changi switches direction with the weather",
+      "A runway's number is its compass heading divided by ten: runway 02 points about 020 degrees",
+      "Most jets cruise between 33,000 and 41,000 feet",
+      "At cruising height the air outside is usually around minus 50 degrees Celsius",
+      "At 900 km/h, a cruising jet covers a kilometre every four seconds",
+      "Most airliners touch down at about 250 to 280 km/h",
+      "Contrails are thin clouds of ice crystals, made from the water in engine exhaust",
+      "The 'black box' flight recorders are actually bright orange, so they're easier to find",
+      "Pilots and air traffic controllers around the world talk to each other in English",
+      "The transponder code 7700 tells controllers a plane has an emergency",
+      "Under the usual rules, planes heading east cruise at odd thousands of feet, and those heading west at even",
+      "Singapore Airlines' non-stop flights to New York are among the longest scheduled flights in the world",
+      "Concorde cruised at twice the speed of sound, at around 60,000 feet",
+      "Airliners are built to take lightning strikes: the current flows around the outside of the plane"
+    ],
+    "A320": [
+      "The A320 first flew on 22 February 1987",
+      "Final assembly lines for the family are in Toulouse, Hamburg, Tianjin and Mobile, Alabama"
+    ],
+    "A20N": [
+      "'neo' stands for New Engine Option",
+      "The A320neo first flew on 25 September 2014",
+      "The A320neo family is the fastest-selling airliner in history"
+    ],
+    "A321": [
+      "The A321 first flew in March 1993"
+    ],
+    "A21N": [
+      "The A321neo first flew in February 2016",
+      "The long-range A321LR can cross the Atlantic on a single aisle"
+    ],
+    "A333": [
+      "The A330 first flew in November 1992"
+    ],
+    "A388": [
+      "Its wing area is about 845 square metres, more than three tennis courts",
+      "SIA flew the world's first A380 passenger flight, Singapore to Sydney, on 25 October 2007",
+      "SIA's first A380 was registered 9V-SKA"
+    ],
+    "B738": [
+      "The 737 family is the best-selling jet airliner ever by deliveries, over 11,000"
+    ],
+    "B38M": [
+      "The 737 MAX first flew on 29 January 2016",
+      "Each LEAP-1B fan is about 1.76 metres across",
+      "Boeing says it burns about 14% less fuel than the 737-800"
+    ],
+    "B788": [
+      "The 787 first flew on 15 December 2009"
+    ],
+    "B789": [
+      "The 787-9 first flew in September 2013",
+      "Qantas flies 787-9s non-stop between Perth and London, over 14,000 km"
+    ],
+    "B78X": [
+      "The 787-10 first flew in March 2017",
+      "SIA received the world's very first 787-10 in March 2018"
+    ],
+    "B77W": [
+      "The 777-300ER first flew in February 2003"
     ]
   },
   "days": [
-    { "date": "12-01", "title": "December skies", "text": "The busiest travel month of the year at Changi" }
+    {
+      "date": "12-01",
+      "title": "December skies",
+      "text": "The busiest travel month of the year at Changi"
+    }
   ]
 }
