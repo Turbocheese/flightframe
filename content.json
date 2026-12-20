@@ -37,6 +37,31 @@
       "match": "SIA21",
       "title": "Ultra long-haul from Newark",
       "text": "SQ21 from New York Newark, one of the longest flights in the world"
+    },
+    {
+      "match": "QFA2",
+      "title": "The Kangaroo Route, homeward",
+      "text": "Qantas QF2 A380, London to Sydney with a stop in Singapore"
+    },
+    {
+      "match": "SIA22",
+      "title": "Off to Newark, non-stop",
+      "text": "SQ22, about 18 hours to New York on an A350 with no economy seats"
+    },
+    {
+      "match": "SIA24",
+      "title": "The world's longest flight",
+      "text": "SQ24 to New York JFK, about 18 hours 40 minutes non-stop"
+    },
+    {
+      "match": "SIA33",
+      "title": "Non-stop from San Francisco",
+      "text": "SQ33, more than 16 hours across the Pacific"
+    },
+    {
+      "match": "SIA34",
+      "title": "Non-stop to San Francisco",
+      "text": "SQ34, more than 15 hours across the Pacific"
     }
   ],
   "facts": {
